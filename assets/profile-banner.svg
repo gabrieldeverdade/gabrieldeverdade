@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="172" viewBox="0 0 960 172" role="img" aria-labelledby="title">
+<title id="title">Gabriel Azevedo Fernandes · Digital analytics and web development</title>
+<defs><linearGradient id="bg"><stop stop-color="#161b33"/><stop offset="1" stop-color="#102c37"/></linearGradient><linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#5eead4"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="170" rx="20" fill="url(#bg)" stroke="#314158"/>
+<path d="M36 32h125" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<text x="36" y="87" fill="#f8fafc" font-size="38" font-weight="700" font-family="system-ui, sans-serif">Gabriel Azevedo Fernandes</text>
+<text x="36" y="126" fill="#cbd5e1" font-size="20" font-family="system-ui, sans-serif">Digital analytics · Web development</text>
+<path d="M760 123l25-20 23 14 32-37 24 12 45-41" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="909" cy="51" r="7" fill="#5eead4"><animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="3"/></circle>
+</svg>
